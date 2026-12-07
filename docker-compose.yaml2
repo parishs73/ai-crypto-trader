@@ -1,0 +1,8 @@
+services:
+
+collector:
+  build: ./crypto-coll
+  container_name: crypto-info-collector
+  restart: unless-stopped
+  volumes:
+    - ./logs:/logs

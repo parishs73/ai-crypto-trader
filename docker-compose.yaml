@@ -1,0 +1,7 @@
+services:
+
+  crypto-db:
+    build:
+      context: ./database
+      dockerfile: Dockerfile
+    container_name: crypto-db
